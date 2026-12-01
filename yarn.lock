@@ -2969,7 +2969,7 @@ __metadata:
     "@typescript-eslint/parser": "npm:^8.72.1"
     autoprefixer: "npm:^10.6.2"
     babel-jest: "npm:^30.5.2"
-    chromatic: "npm:^18.13.4"
+    chromatic: "npm:^18.15.3"
     classnames: "npm:^2.5.1"
     cssnano: "npm:^9.1.1"
     deepmerge: "npm:^4.3.1"
@@ -8293,9 +8293,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chromatic@npm:^18.13.4":
-  version: 18.13.4
-  resolution: "chromatic@npm:18.13.4"
+"chromatic@npm:^18.15.3":
+  version: 18.15.3
+  resolution: "chromatic@npm:18.15.3"
   dependencies:
     semver: "npm:^7.3.5"
   peerDependencies:
@@ -8318,7 +8318,7 @@ __metadata:
     chroma: dist/bin.cjs
     chromatic: dist/bin.cjs
     chromatic-cli: dist/bin.cjs
-  checksum: 10c0/aaedff108f301a70965c88e425e7aa57ecf208d5d69700de3c05b3136d00b21dcc3b948e2c71d21481efc59876cb6ad0c300ce1ba26b3e5cde1c1c766e78762b
+  checksum: 10c0/b8ad67cd5c652713f42cc61dfe9c7069bf45ee8a5eb39f2ece73af1100c5c2c98b4c24af25e165057aefde9be9d2bd5b84c544639410d00408207455cff195b8
   languageName: node
   linkType: hard
 
