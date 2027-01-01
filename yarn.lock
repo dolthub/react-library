@@ -3101,7 +3101,7 @@ __metadata:
     react-markdown: "npm:^10.1.0"
     react-select: "npm:^5.10.2"
     react-select-event: "npm:^5.5.1"
-    react-tooltip: "npm:^6.0.13"
+    react-tooltip: "npm:^6.0.16"
     reactjs-popup: "npm:^2.0.6"
     remark-gfm: "npm:^4.0.1"
     rollup: "npm:^4.67.2"
@@ -16773,16 +16773,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-tooltip@npm:^6.0.13":
-  version: 6.0.13
-  resolution: "react-tooltip@npm:6.0.13"
+"react-tooltip@npm:^6.0.16":
+  version: 6.0.16
+  resolution: "react-tooltip@npm:6.0.16"
   dependencies:
     "@floating-ui/dom": "npm:^1.7.6"
     clsx: "npm:2.1.1"
   peerDependencies:
     react: ">=16.14.0"
     react-dom: ">=16.14.0"
-  checksum: 10c0/dc2beae60b83d9f68da6e576f12050ce8be10b7ba9e6742dc0dbe5ed5ed5f078137b5273ab25350c90dc10bddc7bb73bbb6cafa5255f0dc5ab32af3ea5732f06
+  checksum: 10c0/95aa0df3bb4a3577ffa2474ae4b4bffe0e8027427003a4625874f2c549cc65927e96d5d8f4833ca4eaa217bef4b8ec00e6ae33afd18707c91a8598370adaeeb7
   languageName: node
   linkType: hard
 
